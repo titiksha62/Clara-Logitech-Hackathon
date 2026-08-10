@@ -313,39 +313,6 @@ The chat is designed to provide concise support and redirect situations requirin
 
 ![Clara Guidance](screenshots/guidance.png)
 
-# 📂 Repository Structure
-
-```text
-Clara-Logitech-Hackathon/
-│
-├── README.md
-├── LICENSE
-│
-├── app/
-│   ├── app-link.txt
-│   └── partyrock-app.json
-│
-├── presentation/
-│   └── WWM26-MUM-G-T044-M02_TitikshaBhavsar_Submission.pdf
-│
-├── screenshots/
-│   ├── Screenshot 2026-08-10 224518.png
-│   ├── Screenshot 2026-08-10 224532.png
-│   ├── Screenshot 2026-08-10 224557.png
-│   ├── Screenshot 2026-08-10 224610.png
-│   └── Screenshot 2026-08-10 224752.png
-│
-└── docs/
-    └── Problem Statements & Template/
-        ├── 1st Problem Statement.docx.pdf
-        ├── 2nd Problem Statement.docx.pdf
-        ├── 3rd Problem Statement.docx.pdf
-        ├── 4th Problem Statement.docx.pdf
-        └── AFH Hackathon Presentation.pptx
-```
-
----
-
 # 📁 Project Files
 
 ### `app/partyrock-app.json`
