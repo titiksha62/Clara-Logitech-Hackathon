@@ -94,10 +94,9 @@ User describes concern
 ### Placeholder — Architecture Diagram
 
 > **[DIAGRAM PLACEHOLDER]**  
-> Replace this section with a polished architecture/workflow diagram, e.g. `docs/architecture.png`.
+### System Architecture
 
-`![Clara Architecture](docs/architecture.png)`
-
+![Clara Architecture](screenshots/architecture.svg)
 ---
 
 # ✨ Key Features
@@ -304,26 +303,15 @@ The chat is designed to provide concise support and redirect situations requirin
 - Privacy-filtering pipeline
 
 ---
+## 📸 Screenshots
 
-# 📸 Screenshots
+### App Overview
 
-### Placeholder — App Overview
+![Clara App Overview](screenshots/app-overview.png)
 
-> **[IMAGE PLACEHOLDER 1]**  
-> Replace with a screenshot showing the overall Clara interface.
+### Mental Health Guidance
 
-`![Clara App Overview](screenshots/app-overview.png)`
-
----
-
-### Placeholder — Guidance / Navigation Experience
-
-> **[IMAGE PLACEHOLDER 2]**  
-> Replace with a screenshot showing the generated guidance, consultation questions, or navigation chat.
-
-`![Clara Guidance and Navigation](screenshots/guidance.png)`
-
----
+![Clara Guidance](screenshots/guidance.png)
 
 # 📂 Repository Structure
 
