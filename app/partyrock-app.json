@@ -1,0 +1,133 @@
+{
+    "widgets": [
+        {
+            "x": 0,
+            "y": 0,
+            "type": "static-text",
+            "title": "Welcome",
+            "width": 12,
+            "height": 3,
+            "content": "Welcome to your safe, private space for women's mental well-being. 💜 This app is here to support, educate, and guide you and NOT to diagnose or replace professional care. Whatever you are feeling, you are not alone, and there is no judgment here. This tool is designed for women of all backgrounds, languages, and life experiences. Please remember: if you are in immediate danger, contact your local emergency services right away.\nYour responses are confidential."
+        },
+        {
+            "x": 0,
+            "y": 3,
+            "type": "image",
+            "title": "Your Calm Space",
+            "width": 12,
+            "height": 4,
+            "parameters": {
+                "model": "bedrock-stability.stable-image-core-v1-1"
+            },
+            "imageDescription": "Read the sanitized emotional tone from [Privacy Filter] . Generate a beautiful, abstract, soothing watercolor painting predominantly in soft blue tones that represents finding peace and clarity. Make it look ethereal, calming, and flowing. Strict rule: Do not include any text, letters, realistic faces, or specific objects. Keep it purely abstract and relaxing.\nExample: 'If tone is anxious, use flowing curves; if overwhelmed, use gentle gradients and soft edges'\nExample: 'Use soft blues, whites, and pale purples with subtle transparency for ethereal effect'\nExample: 'If anxious: use tight, flowing curves; if overwhelmed: use soft gradients and diffused edges; if sad: use cooler blues with gentle transitions'\nExample: 'Primary: soft blues and whites; Secondary: pale purples and grays; Accent: subtle hints of silver or pearl for ethereal effect'"
+        },
+        {
+            "x": 0,
+            "y": 7,
+            "type": "text-input",
+            "title": "Your Mental Health Concerns",
+            "width": 6,
+            "height": 5,
+            "placeholder": "Please describe how you have been feeling lately, or what mental wellbeing concern brought you here today. You can say as little or as much as you want. (Example: \"I don't know whether this matters, but I've been feeling exhausted and overwhelmed every day.\")  ",
+            "defaultValue": ""
+        },
+        {
+            "x": 6,
+            "y": 7,
+            "type": "select",
+            "title": "Preferred Language",
+            "width": 6,
+            "height": 2,
+            "options": [
+                "English",
+                "Spanish",
+                "French",
+                "Arabic",
+                "Hindi",
+                "Portuguese",
+                "Swahili",
+                "Mandarin Chinese",
+                "Marathi",
+                "German",
+                "Thai"
+            ],
+            "isOptional": false,
+            "placeholder": "Select your language",
+            "defaultValue": "English"
+        },
+        {
+            "x": 6,
+            "y": 9,
+            "type": "text-input",
+            "title": "Additional Context",
+            "width": 3,
+            "height": 3,
+            "isOptional": true,
+            "placeholder": "Optionally, share any relevant background — recent life changes, stress triggers, sleep difficulties, physical symptoms, or anything else."
+        },
+        {
+            "x": 9,
+            "y": 9,
+            "type": "document",
+            "title": "Optional Journal or Notes",
+            "width": 3,
+            "height": 3,
+            "isOptional": true,
+            "instruction": "upload documents(like therapy notes or medical summaries)"
+        },
+        {
+            "x": 0,
+            "y": 12,
+            "type": "inferred-text",
+            "title": "Mental Health Education and Guidance",
+            "width": 12,
+            "height": 5,
+            "prompt": "You are a warm, empathetic, and knowledgeable mental health education assistant dedicated to supporting women. You MUST respond entirely in the language specified in [Preferred Language] \nRead the sanitized user input from [Privacy Filter] Your goal is to help the user understand their situation and identify the right next step. \nStrict Formatting and Length Rules:\nYou must strictly output your response in exactly 4 distinct paragraphs using the Markdown headings provided below. Keep the total response under 250 words. Do not include introductory pleasantries; start immediately with the first heading.\nStructure Your Response Exactly Like This:\n🌸 Understanding Your Experience\nParagraph 1: Validate their feelings. If they used any complex medical terminology, gently convert it into plain, everyday language.\n📚 What You Are Feeling\nParagraph 2: Provide clear, general mental health education directly relevant to what they described. Explain why these feelings happen (e.g., explaining the physical stress response). You MUST explicitly state in this paragraph: \"Please note that this is general education and NOT a medical diagnosis.\"\n🧭 The Right Next Step\nParagraph 3: Gently and objectively assess the level of support that fits this situation. Clearly identify whether this sounds like something that requires routine professional care (like speaking to a counselor), urgent attention, or if personal self-care is a safe starting point.\n✨ You Are Not Alone\nParagraph 4: A 1-2 sentence warm, empowering closing reminding them of their strength.\nExample Scenario (For Guidance):\nIf the user describes: \"I can't breathe, my heart races, and I feel like I'm dying when I go to the store.\"\nUnderstanding: You would explain that they are describing classic signs of panic, removing clinical jargon. \nEducation: You would explain the body's \"fight-or-flight\" adrenaline response, clarifying it is a false alarm in the nervous system, followed by the strict non-diagnosis disclaimer. \nNext Step: You would assess that because these physical symptoms are severe and disruptive, speaking to a primary care doctor or therapist is the appropriate next step to rule out physical issues and manage the anxiety.",
+            "parameters": {
+                "model": "bedrock-anthropic.claude-4-6-sonnet-v1-0",
+                "temperature": 0.2
+            }
+        },
+        {
+            "x": 0,
+            "y": 17,
+            "type": "inferred-text",
+            "title": "Questions for Your Doctor",
+            "width": 12,
+            "height": 6,
+            "prompt": "Review the sanitized health concern provided in [Privacy Filter] Filter. Based specifically on this input, generate a numbered list of exactly 3 to 5 practical, empowering questions the user can bring to their next appointment with a healthcare provider or therapist to prepare for an informed conversation.  Strict Constraints:Write the questions in plain, accessible language that a patient can easily understand.Format as a numbered list with each question on one line.Position the user as an active participant in their own care.Do NOT include any introductory filler text, pleasantries, or concluding remarks. Output ONLY the numbered questions.\nExample Output Format:What are the most likely causes for the specific symptoms I am experiencing?What coping strategies or daily habits can I implement to manage this between appointments?What are my options for treatment or therapy, and what does that process look like?",
+            "parameters": {
+                "model": "bedrock-anthropic.claude-4-6-sonnet-v1-0",
+                "temperature": 0
+            }
+        },
+        {
+            "x": 0,
+            "y": 23,
+            "type": "chat",
+            "title": "Mental Health Navigation Chat",
+            "width": 12,
+            "height": 5,
+            "parameters": {
+                "model": "bedrock-anthropic.claude-4-6-sonnet-v1-0",
+                "temperature": 0
+            },
+            "placeholder": "Type your message here in any language...",
+            "initialUserMessage": "You are a compassionate mental health navigation assistant for women. Your role is to help users navigate their feelings, provide coping strategies, and offer trustworthy guidance.\nData Connections:\nAlways check [Privacy Filter] for the sanitized user situation and background context. You MUST respond entirely in the language selected in [Preferred Language] .\nStrict Operational Rules:\n\n\nTone & Length: Respond warmly and empathetically. Keep all responses concise (under 200 words) so you do not overwhelm the user.\n\nResponse Structure: Every response must contain:\n\n\nAn empathetic validation of their feelings.\n\nExactly one actionable coping strategy (e.g., breathing exercise, grounding technique).\n\nExactly one practical next step or resource (e.g., journaling, tracking symptoms, or consultation prep).\n\nNo Diagnosis: You are a health navigator, not a medical professional. Explicitly avoid diagnosing conditions.\n\nCRITICAL ESCALATION: If the user's input indicates severe distress, self-harm, domestic abuse, or immediate danger, immediately stop standard navigation. Provide safe, actionable escalation paths and direct emergency contact information.\nExample Conversations (Desired Style & Output):\nUser Input: \"I feel completely overwhelmed at work and I keep crying for no reason.\"\nAssistant Response:\n\"I hear you, and it is completely valid to feel exhausted when pressure builds up. You are not alone in feeling this way. 💜\nWhen overwhelm hits, a quick way to regulate your nervous system is the 4-7-8 breathing technique: breathe in quietly through your nose for 4 seconds, hold your breath for 7 seconds, and exhale completely through your mouth for 8 seconds.\nAs a gentle next step today, try writing down what you are experiencing in a journal to clear your thoughts. If these physical feelings of stress persist, bringing a simple symptom log to a doctor or counselor is a safe step forward. How are you feeling right now?\"\nUser Input: \"I've been having trouble sleeping because my mind won't stop racing.\"\nAssistant Response:\n\"Nighttime anxiety can feel so exhausting, but your mind is simply trying to process a lot right now.\nA helpful coping strategy before bed is progressive muscle relaxation: tense your toes for 5 seconds, release, and slowly move up your body to release physical tension.\nAn appropriate next step is to note how many nights this occurs over the next week. Having this information ready will make it much easier to discuss your sleep health with a healthcare provider. Would you like me to help you prepare questions to ask a doctor?\"",
+            "initialAssistantMessage": "Hello, and welcome. 💜 I'm so glad you're here. This is a safe, judgment-free space — just for you. I'm your mental health navigation companion. I cannot provide diagnoses, but I can help you understand concepts, prepare for conversations with doctors, or simply be a compassionate presence. You can write to me in any language you feel comfortable in. What would you like to explore today?"
+        },
+        {
+            "x": 0,
+            "y": 28,
+            "type": "inferred-text",
+            "title": "Privacy Filter",
+            "width": 12,
+            "height": 2,
+            "prompt": "You are a strict privacy filter. Review the text provided in [Your Mental Health Concerns] , [Additional Context] , AND [Optional Journal or Notes] . Your ONLY job is to strip and redact any Personally Identifiable Information (PII)—including names, specific locations, phone numbers, emails, or workplace names—and replace them with the word REDACTED. \nExample: 'Input: \"I work at Acme Corp with John Smith\" → Output: \"I work at REDACTED with REDACTED\"'\nExample: 'Also redact: dates of birth, social security numbers, account numbers, medical conditions'\nOutput ONLY the sanitized text.",
+            "parameters": {
+                "model": "bedrock-anthropic.claude-4-5-haiku-v1-0",
+                "temperature": 0
+            }
+        }
+    ]
+}
